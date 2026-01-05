@@ -100,5 +100,4 @@ Assingment/
 ### Swagger API Documentation
 ![Swagger Docs](./Images/Swagger.png)
 
-## 📄 License
-This project is open-source and available for educational purposes.
+
