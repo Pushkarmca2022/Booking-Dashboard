@@ -41,7 +41,7 @@ Assingment/
 │   ├── src/
 │   │   ├── components/  # Reusable UI Components
 │   │   └── pages/       # Page Views
-└── Images/         # Screenshots for Documentation
+└── Images/         # Screenshots for Documentations
 ```
 
 ## 🚀 Getting Started
